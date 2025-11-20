@@ -1,0 +1,23 @@
+# ASSISTGUI Requirements
+
+# Core dependencies
+requests>=2.31.0
+pillow>=10.0.0
+
+# GUI automation
+pyautogui>=0.9.54
+
+# OCR (optional but recommended)
+pytesseract>=0.3.10
+
+# Window management (platform-specific)
+pygetwindow>=0.0.9; platform_system=="Windows"
+
+# Video processing (optional)
+# opencv-python>=4.8.0
+# moviepy>=1.0.3
+
+# Development dependencies
+pytest>=7.4.0
+black>=23.7.0
+flake8>=6.1.0
